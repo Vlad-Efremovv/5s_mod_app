@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282311556659",
+    "project_id": "fir-prod-a2e46",
+    "storage_bucket": "fir-prod-a2e46.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282311556659:android:a5532400ad2ae54573ed46",
+        "android_client_info": {
+          "package_name": "com.ksc.lean_production"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-TCn0hUHr_c8LWhTbmmA8JYI1OrA4kfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
